@@ -12,7 +12,7 @@ Now that you bought your vehicle you can spam it with the **CMD** _/garage_
 
 **Vehicles Commands**
 
-**CMD** _/garage_
+**CMD** _/car_
 With this command you can see your available vehicles
  you can also spawn your vehicle with this option.
 
