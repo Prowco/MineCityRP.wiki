@@ -11,11 +11,14 @@ https://www.spigotmc.org/resources/qualityarmory-vehicles-2.59129/
 https://www.spigotmc.org/resources/gps-1-9-1-18-global-positioning-system-for-yourserver.53672/
 
 **Free Plugins (Optional but Recommended):**
+
 ● Citizens (Free version):
 http://ci.citizensnpcs.co/job/Citizens2
+
 ● PocketGames:
 https://www.spigotmc.org/resources/pocketgames-premium-minigames-multiplayer-si
 ngle-player.48676/
+
 ● OpenAudioMC (Proximity Voice Chat & Real-time Music):
 https://www.spigotmc.org/resources/openaudiomc-realtime-music-and-effects-bunge
 ecord.30691/
